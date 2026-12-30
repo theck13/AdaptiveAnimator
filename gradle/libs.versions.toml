@@ -1,7 +1,7 @@
 [versions]
 activity = "1.13.1"
 compose = "2026.12.00"
-gradle = "9.4.0"
+gradle = "9.4.1"
 kotlin = "2.4.10"
 
 [libraries]

@@ -18,6 +18,7 @@ android {
 
     defaultConfig {
         compileSdk = 37
+        compileSdkMinor = 1
         minSdk = 26
         targetSdk = 37
         versionCode = 2
